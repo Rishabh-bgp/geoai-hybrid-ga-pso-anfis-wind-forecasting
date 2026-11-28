@@ -12,7 +12,7 @@
 
 Er. Rishabh Aryan and Prof. Dr. Tryambak Hiwarkar (2026). "A Unified GeoAI Hybrid Framework for African Windscapes: Integrating Evolutionary Swarm, Fuzzy-Neuro Computing, and Probabilistic Spatio-Temporal Wind Forecasting for Sustainable Regional Energy Planning." *African Journal of Geography and Regional Planning (AJGRP)*.
 
-**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## Method · 方法
 
