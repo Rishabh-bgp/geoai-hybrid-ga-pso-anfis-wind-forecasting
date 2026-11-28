@@ -12,6 +12,8 @@
 
 Er. Rishabh Aryan and Prof. Dr. Tryambak Hiwarkar (2026). "A Unified GeoAI Hybrid Framework for African Windscapes: Integrating Evolutionary Swarm, Fuzzy-Neuro Computing, and Probabilistic Spatio-Temporal Wind Forecasting for Sustainable Regional Energy Planning." *African Journal of Geography and Regional Planning (AJGRP)*.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 **GeoAI hybrid GA–PSO–ANFIS–CNN-LSTM** is the reference implementation of my paper on a probabilistic, multi-site **wind speed forecasting** method: a genetic algorithm (GA) picks the network architecture, particle swarm optimization (PSO) tunes the learning rate and dropout, an ANFIS fuzzy layer encodes the inputs, and a CNN-LSTM predicts quantiles with Monte-Carlo dropout for uncertainty. The paper proposes combining geospatial site features with a two-level metaheuristic search (GA then PSO) around an ANFIS → CNN-LSTM quantile network, so that forecasts for many wind sites come with calibrated uncertainty (pinball loss, CRPS, interval coverage).
